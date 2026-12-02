@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Préstamo de Libros - Librería</title>
+</head>
+<body style="background-color: #fdf8f0; color: #4a3b32; font-family: sans-serif; padding: 20px;">
+
+    <h1 style="color: #5c3a21;">Solicitud de Préstamo de Libro</h1>
+    <p>Llena el siguiente formulario para generar tu ficha digital de recolección.</p>
+
+    <form style="background-color: #ffffff; padding: 20px; border: 1px solid #d7c4b7;">
+        <fieldset style="border: 1px solid #8c6239; background-color: #faf4eb;">
+            <legend style="color: #5c3a21;"><b>Datos del Usuario</b></legend>
+            
+            <label for="nombre">Nombre completo:</label><br>
+            <input type="text" id="nombre" name="nombre" required style="width: 100%; padding: 5px;"><br><br>
+
+            <label for="usuario">Número de Usuario / Credencial:</label><br>
+            <input type="text" id="usuario" name="usuario" placeholder="Ej. usuario-12345" required style="width: 100%; padding: 5px;"><br><br>
+
+            <label for="telefono">Teléfono de contacto:</label><br>
+            <input type="tel" id="telefono" name="telefono" required style="width: 100%; padding: 5px;"><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset style="border: 1px solid #8c6239; background-color: #faf4eb;">
+            <legend style="color: #5c3a21;"><b>Datos del Libro Solicitado</b></legend>
+
+            <label for="libro">Nombre del libro a solicitar:</label><br>
+            <input type="text" id="libro" name="libro" required style="width: 100%; padding: 5px;"><br><br>
+
+            <label for="fecha">Fecha preferida de recolección (No mayor a 2 dias):</label><br>
+            <input type="date" id="fecha" name="fecha" required style="padding: 5px;"><br>
+        </fieldset>
+
+        <br>
+        <button type="submit" style="background-color: #8c6239; color: white; border: none; padding: 10px 20px; cursor: pointer; font-size: 15px;">Generar Ficha Digital</button>
+    </form>
+
+    <br><hr style="border-color: #d7c4b7;"><br>
+
+<img src="">
+
+    <h2 style="color: #5c3a21;">Ficha Digital de Recolección (General para todos los usuarios)</h2>
+    <div style="border: 2px #8c6239; background-color: #f7ebd9; padding: 15px;">
+        <p><b>Estado de solicitud:</b> <span style="color: green;">Aprobada</span></p>
+        <p><b>Mensaje:</b> Por favor pase a recoger su libro en las instalaciones dentro del horario solicitado (máximo 48 horas tras generar la ficha).</p>
+        <p><b>Horario de atención:</b> Lunes a Viernes de 9:00 AM a 6:00 PM.</p>
+    </div>
+
+    <br>
+
+    <h2 style="color: #5c3a21;">Reglas y Cuidados del Libro Físico</h2>
+    <div style="background-color: #ffffff; padding: 15px; border-left: 5px solid #8c6239;">
+        <ul>
+            <li>Mantener el libro alejado de líquidos o alimentos.</li>
+            <li>NO rayar, subrayar ni doblar las hojas de las páginas.</li>
+            <li>Usar un separador de libros adecuado.</li>
+            <li>El tiempo máximo de préstamo es de <b>14 días</b> a partir de la fecha de entrega. (Despúes de ese tiempo si aún lo necesita lo puede volver a solicitar)</li>
+            <li>En caso de extravío o daño grave, se deberá reponer el libro en físico.</li>
+        </ul>
+    </div>
+
+    <br><hr style="border-color: #d7c4b7;"><br>
+
+    <a href="zaida.html">
+        <button type="button" style="background-color: #6e472b; color: white; border: none; padding: 10px 20px; font-size: 16px; cursor: pointer;">Volver a la Página Principal</button>
+    </a>
+
+</body>
+</html>

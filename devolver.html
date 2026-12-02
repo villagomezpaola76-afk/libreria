@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Devolución de Libros - Librería</title>
+</head>
+<body style="background-color: #fdf8f0; color: #4a3b32; font-family: sans-serif; padding: 20px;">
+
+    <h1 style="color: #5c3a21;">Devolución de Libro Físico</h1>
+    <p>Registra la entrega de tu libro prestado completando la siguiente información:</p>
+
+    <form style="background-color: #ffffff; padding: 20px; border: 1px; color:#ed7c4b7;">
+        <fieldset style="border: 1px; color:#8c6239; background-color: #faf4eb;">
+            <legend style="color: #5c3a21;"><b>Registro de Devolución</b></legend>
+
+            <label for="id_usuario">Número de Usuario / Credencial:</label><br>
+            <input type="text" id="id_usuario" name="id_usuario" required style="width: 100%; padding: 5px;"><br><br>
+
+            <label for="libro_devuelto">Nombre del libro a regresar:</label><br>
+            <input type="text" id="libro_devuelto" name="libro_devuelto" required style="width: 100%; padding: 5px;"><br><br>
+
+            <label for="tiempo">¿Cuánto tiempo tuviste el libro?:</label><br>
+            <select id="tiempo" name="tiempo" style="padding: 5px;">
+                <option value="menos_semana">Menos de 1 semana</option>
+                <option value="1_semana">1 semana</option>
+                <option value="2_semanas">2 semanas (tiempo límite normal)</option>
+                <option value="mas_tiempo">Más de 2 semanas (Con retraso y penalización)</option>
+            </select><br><br>
+
+            <label for="estado_libro">¿En qué condición devuelves el libro?</label><br>
+            <select id="estado_libro" name="estado_libro" style="padding: 5px;">
+                <option value="excelente">Excelente estado</option>
+                <option value="bueno">Buen estado (uso normal)</option>
+                <option value="dañado">Con ligeros daños</option>
+            </select>
+        </fieldset>
+<p font-color:#663333> <b>Recuerda que al entregar los libros constantemente con daños, perderas tu derecho a solicitarlos</b> </p>
+
+        <pbr>
+
+        <fieldset style="border: 1px;  color;#8c6239; background-color: #faf4eb;">
+            <legend style="color: #5c3a21;"><b>Encuesta de Satisfacción</b></legend>
+
+            <p>1. ¿Cómo calificarías la atención al momento del préstamo y entrega?</p>
+            <input type="radio" id="r1" name="satisfaccion" value="excelente"> <label for="r1">Excelente</label><br>
+            <input type="radio" id="r2" name="satisfaccion" value="bueno"> <label for="r2">Bueno</label><br>
+            <input type="radio" id="r3" name="satisfaccion" value="regular"> <label for="r3">Regular / Malo</label><br><br>
+
+            <p>2. ¿El libro físico se encontraba en buenas condiciones al recibirlo?</p>
+            <input type="radio" id="e1" name="condicion_inicial" value="si"> <label for="e1">Sí, completamente</label><br>
+            <input type="radio" id="e2" name="condicion_inicial" value="no"> <label for="e2">No, tenía hojas sueltas o marcadas</label><br><br>
+
+            <p>3. ¿Recomendarías este libro a otros lectores?</p>
+            <input type="radio" id="s1" name="recomienda" value="si"> <label for="s1">Sí, ¡lo recomiendo mucho!</label><br>
+            <input type="radio" id="s2" name="recomienda" value="no"> <label for="s2">No me gustó</label><br><br>
+
+            <label for="comentarios">Comentarios extra, quejas o sugerencias de nuevos libros que te gustaría ver :) :</label><br>
+<br>
+            <textarea id="comentarios" name="comentarios" rows="4" style="width: 100%; padding: 5px;" placeholder="Escribe tus comentarios aquí..."></textarea>
+        </fieldset>
+
+        <br>
+        <button type="submit" style="background-color: #8c6239; color: white; border: 1px; padding: 10px 20px; cursor: pointer; font-size: 15px;">Procesar Devolución y Enviar Encuesta</button>
+    </form>
+
+    <br><hr style="border-color: #d7c4b7;"><br>
+
+    <a href="zaida.html">
+        <button type="button" style="background-color: #6e472b; color: white; border: none; padding: 10px 20px; font-size: 16px; cursor: pointer;">Volver a la Página Principal</button>
+    </a>
+
+</body>
+</html>
